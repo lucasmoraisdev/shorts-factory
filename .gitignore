@@ -1,0 +1,57 @@
+# Python & uv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Remotion
+remotion/node_modules/
+remotion/out/
+remotion/.remotion/
+remotion/public/*.wav
+
+# Heavy local models, generated media & audio assets (synthesized automatically at runtime)
+models/
+output/
+work/
+tmp/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.onnx
+*.bin
+*.safetensors
+*.ckpt
+
+# Secrets & credentials
+.env
+.env.local
+credentials/
+client_secret*.json
+token*.json
+credentials*.json
+
+# Personal / private channels, local agent rules & private scripts (kept local only)
+AGENTS.md
+*.local.md
+channels/*
+!channels/README.md
+!channels/example-data-viz/
+!channels/example-cartoon-explainer/
+!channels/example-visual-story/
+channels/**/REVIEW_BATCH.md
+channels/**/UPLOAD_SHEET.md
+channels/**/BRANDING.md
+scripts/
+src/shorts_factory/workers/render_cinema_ptbr.py
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

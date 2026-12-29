@@ -1,0 +1,68 @@
+{
+  "episode_id": "ep_001",
+  "channel": "example-visual-story",
+  "format": "short",
+  "title": "Why Giant Wind Turbine Blades Are Hollow Inside",
+  "description": "How internal shear webs, fiberglass shells, and lightning conductors let 100-meter wind turbine blades survive hurricane-force winds.\n\n#Shorts #HowItWorks #Engineering",
+  "hashtags": [
+    "#Shorts",
+    "#HowItWorks",
+    "#Engineering"
+  ],
+  "topic_slug": "why-wind-turbine-blades-are-hollow",
+  "source_data_note": "NREL Wind Energy Engineering Overview",
+  "pinned_comment": "Would you have guessed a single blade can stretch longer than a football field?",
+  "status": "draft",
+  "approved_by_human": false,
+  "human_notes": "",
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "A modern offshore wind turbine blade is longer than a football field, yet it is completely hollow inside.",
+      "badge_label": "100M+ BLADE",
+      "image_prompt": "Wide aerial shot of a massive offshore wind turbine blade stretching over dark ocean waves",
+      "camera_motion": "zoom_in",
+      "sfx_cue": "impact"
+    },
+    {
+      "id": "s2",
+      "narration": "If engineers cast that blade out of solid metal, its own weight would snap the hub before the wind even blew.",
+      "badge_label": "WEIGHT LIMIT",
+      "image_prompt": "Technical cross-section comparison showing a heavy solid steel beam cracking under gravity",
+      "camera_motion": "pan_right",
+      "sfx_cue": "whoosh"
+    },
+    {
+      "id": "s3",
+      "narration": "Instead, factories mold thin fiberglass and carbon-fiber shells around two vertical internal walls called shear webs.",
+      "badge_label": "SHEAR WEBS",
+      "image_prompt": "Detailed 3D cutaway inside a hollow fiberglass wind turbine blade revealing twin vertical I-beam shear webs",
+      "camera_motion": "zoom_in",
+      "sfx_cue": "click"
+    },
+    {
+      "id": "s4",
+      "narration": "Just like a hollow bird bone, placing structural material along the outer edge maximizes stiffness while slashing mass.",
+      "badge_label": "STIFFNESS RATIO",
+      "image_prompt": "Split engineering diagram contrasting a hollow composite airfoil cross-section with a lightweight truss structure",
+      "camera_motion": "zoom_out",
+      "sfx_cue": "whoosh"
+    },
+    {
+      "id": "s5",
+      "narration": "Hidden copper cables also snake down the hollow core, safely channeling direct lightning strikes straight into the ground.",
+      "badge_label": "LIGHTNING PATH",
+      "image_prompt": "Dramatic cutaway showing glowing copper lightning conductor cables routed inside a wind turbine blade down to the tower",
+      "camera_motion": "pan_left",
+      "sfx_cue": "riser"
+    },
+    {
+      "id": "s6",
+      "narration": "That hollow composite skeleton lets the tip bend several meters in a storm while spinning smoothly for twenty-five years.",
+      "badge_label": "25-YEAR FLEX",
+      "image_prompt": "Sunset view of wind turbine blades gracefully flexing against storm clouds while generating clean electricity",
+      "camera_motion": "zoom_out",
+      "sfx_cue": "impact"
+    }
+  ]
+}

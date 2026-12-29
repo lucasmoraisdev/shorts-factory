@@ -1,0 +1,29 @@
+name: cpu-only
+description: "100% CPU profile ($0, no NVIDIA GPU required) — Kokoro ONNX TTS + Faster-Whisper int8 + Remotion/FFmpeg libx264"
+
+llm:
+  provider: manual_batch   # manual_batch (write/paste JSON via any AI chat) | ollama | gemini | openai
+  model: gemini-2.5-flash
+  base_url: ""
+
+tts:
+  provider: kokoro_onnx    # kokoro_onnx ($0 fast local CPU) | edge_tts ($0 online) | chatterbox (GPU recommended) | elevenlabs
+  speed: 1.00
+  device: cpu
+
+subtitles:
+  provider: faster_whisper
+  model_size: small.en     # fast & accurate on CPU int8
+  device: cpu
+  compute_type: int8
+
+images:
+  provider: folder_manual  # folder_manual | placeholder | comfyui_flux | fal_flux
+  comfyui_url: "http://127.0.0.1:8188"
+  fal_model: "fal-ai/flux/schnell"
+
+render:
+  video_codec: libx264
+  fps: 30
+  crf: 21
+  remotion_concurrency: 2

@@ -1,0 +1,74 @@
+{
+  "episode_id": "ep_001",
+  "channel": "example-cartoon-explainer",
+  "format": "short",
+  "title": "How Engineers Pour Concrete Underwater for Bridge Piers",
+  "description": "How cofferdams create a dry temporary work pit in the middle of a deep river so engineers can anchor bridge piers to solid bedrock.\n\n#Shorts #Engineering #Animation",
+  "hashtags": [
+    "#Shorts",
+    "#Engineering",
+    "#Animation"
+  ],
+  "topic_slug": "underwater-bridge-piers-cofferdam",
+  "source_data_note": "Standard Civil Engineering Cofferdam Method",
+  "pinned_comment": "Have you ever wondered how bridges stand in fast rivers without washing away?",
+  "status": "draft",
+  "approved_by_human": false,
+  "human_notes": "",
+  "scenes": [
+    {
+      "id": "s1",
+      "narration": "How do engineers anchor concrete bridge towers inside a rushing river without the water washing everything away?",
+      "badge_label": "THE PARADOX",
+      "animation_preset": "bridge_paradox",
+      "image_prompt": "2D cartoon river bridge with submerged concrete piers under flowing blue water",
+      "camera_motion": "zoom_in",
+      "sfx_cue": "impact"
+    },
+    {
+      "id": "s2",
+      "narration": "First, floating crane barges haul heavy interlocking steel sheets out to the exact center of the channel.",
+      "badge_label": "STEP 1: BARGE",
+      "animation_preset": "cofferdam_barge",
+      "image_prompt": "2D cartoon crane barge lifting steel sheet piles over a bright river",
+      "camera_motion": "pan_right",
+      "sfx_cue": "whoosh"
+    },
+    {
+      "id": "s3",
+      "narration": "Vibratory hammers drive each steel wall deep into the mud, locking them together into a watertight ring called a cofferdam.",
+      "badge_label": "STEP 2: COFFERDAM",
+      "animation_preset": "interlocking_steel",
+      "image_prompt": "2D cartoon cutaway of interlocking steel sheets driven into riverbed sand and clay",
+      "camera_motion": "zoom_in",
+      "sfx_cue": "click"
+    },
+    {
+      "id": "s4",
+      "narration": "Next, industrial pumps drain millions of liters out of the steel enclosure, turning the riverbed into a dry workshop.",
+      "badge_label": "STEP 3: DEWATERING",
+      "animation_preset": "dewatering_pit",
+      "image_prompt": "2D cartoon red industrial water pumps draining a steel cofferdam box in a river",
+      "camera_motion": "zoom_out",
+      "sfx_cue": "riser"
+    },
+    {
+      "id": "s5",
+      "narration": "Inside that dry pit, crews drill steel-reinforced foundation piles straight down into solid bedrock beneath the silt.",
+      "badge_label": "STEP 4: BEDROCK",
+      "animation_preset": "bedrock_piles",
+      "image_prompt": "2D cartoon rotary rig drilling concrete bridge piles into deep grey bedrock",
+      "camera_motion": "zoom_in",
+      "sfx_cue": "impact"
+    },
+    {
+      "id": "s6",
+      "narration": "Once the concrete cures, workers pull out the steel walls, leaving a permanent bridge pier standing strong against the current.",
+      "badge_label": "FINAL PIER",
+      "animation_preset": "final_bridge",
+      "image_prompt": "2D cartoon completed suspension bridge with traffic crossing above the finished river pier",
+      "camera_motion": "pan_left",
+      "sfx_cue": "whoosh"
+    }
+  ]
+}

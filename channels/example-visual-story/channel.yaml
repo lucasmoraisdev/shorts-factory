@@ -1,0 +1,46 @@
+slug: example-visual-story
+display_name: "Visual Story Demo"
+language: en-US
+niche: "Science and everyday machines explained with illustrated cutaway scenes"
+engine: ffmpeg_visual
+
+voice:
+  chatterbox_ref_audio: ""
+  chatterbox_exaggeration: 0.42
+  chatterbox_cfg_weight: 0.50
+  kokoro_voice: am_michael
+  edge_voice: en-US-BrianMultilingualNeural
+  speed: 1.05
+  bass_boost_db: 2.0
+  treble_boost_db: 1.0
+  music_bed: ambient_tech
+
+visual:
+  animation_style: "illustrated_cutaway_ken_burns"
+  transition_style: "cut"
+  font_family: "'Segoe UI', 'Arial', sans-serif"
+  style_guide: >-
+    Clean technical cutaway illustration with crisp studio lighting, matte industrial palette,
+    high contrast focal subject, no embedded text.
+  accent_color: "#38BDF8"
+  secondary_color: "#F59E0B"
+  danger_color: "#EF4444"
+  bg_color: "#0B1120"
+  caption_highlight: "#FACC15"
+  burn_tech_badge: true
+
+editorial:
+  short_target_words: [95, 135]
+  long_chapter_words: [350, 460]
+  forbidden_patterns:
+    - "hello everyone"
+    - "welcome back"
+    - "did you know"
+    - "smash that like"
+  contains_synthetic_media: false
+
+publishing:
+  daily_slots_utc: ["16:30", "23:30"]
+  default_hashtags: ["#Shorts", "#HowItWorks", "#Engineering"]
+  category_id: "28"
+  made_for_kids: false

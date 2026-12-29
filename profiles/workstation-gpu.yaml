@@ -1,0 +1,30 @@
+name: workstation-gpu
+description: "High-VRAM workstation (12 GB+ GPU) — 100% local & offline ($0) with Ollama + ComfyUI Flux + Chatterbox + NVENC"
+
+llm:
+  provider: ollama         # local ollama ($0) or manual_batch
+  model: qwen2.5:14b
+  base_url: "http://127.0.0.1:11434"
+
+tts:
+  provider: chatterbox     # chatterbox ($0 local GPU) | kokoro_onnx | edge_tts | elevenlabs
+  speed: 1.00
+  device: cuda
+
+subtitles:
+  provider: faster_whisper
+  model_size: medium.en
+  device: cuda
+  compute_type: float16
+
+images:
+  provider: comfyui_flux   # gera imagens Flux.1 localmente via API do ComfyUI ($0)
+  comfyui_url: "http://127.0.0.1:8188"
+  comfyui_workflow: "assets/workflows/flux_schnell_9x16.json"
+  fal_model: "fal-ai/flux/schnell"
+
+render:
+  video_codec: h264_nvenc
+  fps: 30
+  crf: 18
+  remotion_concurrency: 6

@@ -1,0 +1,29 @@
+name: laptop-4gb
+description: "Laptop with 4 GB VRAM GPU (e.g., RTX 3050 Laptop) — $0 local Chatterbox/Kokoro TTS, Faster-Whisper, Remotion & FFmpeg NVENC"
+
+llm:
+  provider: manual_batch   # manual_batch (write JSON via any AI chat = $0) | ollama | gemini | openai
+  model: gemini-2.5-flash
+  base_url: ""
+
+tts:
+  provider: chatterbox     # chatterbox ($0 local GPU) | kokoro_onnx ($0 fast CPU) | edge_tts | elevenlabs
+  speed: 1.00
+  device: auto
+
+subtitles:
+  provider: faster_whisper
+  model_size: small.en     # fast & accurate on CPU int8 (~3s per Short)
+  device: cpu              # cpu int8 avoids CUDA Toolkit 12 setup; 'auto' falls back automatically
+  compute_type: int8
+
+images:
+  provider: folder_manual  # folder_manual (local assets) | comfyui_flux | fal_flux | placeholder
+  comfyui_url: "http://127.0.0.1:8188"
+  fal_model: "fal-ai/flux/schnell"
+
+render:
+  video_codec: h264_nvenc  # cai automaticamente para libx264 se NVENC nao estiver disponivel
+  fps: 30
+  crf: 20
+  remotion_concurrency: 4

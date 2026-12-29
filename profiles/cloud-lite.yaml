@@ -1,0 +1,29 @@
+name: cloud-lite
+description: "Perfil hibrido ultra-barato (~$3/mes) — voz e render locais ($0) + Gemini Flash + Flux Schnell via API"
+
+llm:
+  provider: gemini
+  model: gemini-2.5-flash
+  base_url: ""
+
+tts:
+  provider: chatterbox
+  speed: 1.00
+  device: auto
+
+subtitles:
+  provider: faster_whisper
+  model_size: small.en
+  device: auto
+  compute_type: int8
+
+images:
+  provider: fal_flux       # ~$0.003/imagem (~$2-3/mes para 60 Shorts)
+  comfyui_url: "http://127.0.0.1:8188"
+  fal_model: "fal-ai/flux/schnell"
+
+render:
+  video_codec: h264_nvenc
+  fps: 30
+  crf: 19
+  remotion_concurrency: 4

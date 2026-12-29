@@ -1,0 +1,46 @@
+slug: example-cartoon-explainer
+display_name: "Cartoon Explainer Demo"
+language: en-US
+niche: "Civil engineering and how everyday megastructures work, explained in 2D vector animation"
+engine: remotion_cartoon
+
+voice:
+  chatterbox_ref_audio: ""
+  chatterbox_exaggeration: 0.42
+  chatterbox_cfg_weight: 0.50
+  kokoro_voice: am_michael
+  edge_voice: en-US-AndrewMultilingualNeural
+  speed: 1.05
+  bass_boost_db: 1.8
+  treble_boost_db: 1.0
+  music_bed: ambient_tech
+
+visual:
+  animation_style: "retro_2d_vector_cartoon"
+  transition_style: "iris_wipe"
+  font_family: "'Trebuchet MS', 'Segoe UI', 'Arial Black', sans-serif"
+  style_guide: >-
+    Mid-century 2D vector cartoon animation with thick black ink outlines (#141824),
+    cel-shaded vivid colors, continuous 30fps motion, and circular iris-wipe transitions.
+  accent_color: "#E11D48"
+  secondary_color: "#FACC15"
+  danger_color: "#DC2626"
+  bg_color: "#4FC3F7"
+  caption_highlight: "#FACC15"
+  burn_tech_badge: true
+
+editorial:
+  short_target_words: [95, 135]
+  long_chapter_words: [350, 460]
+  forbidden_patterns:
+    - "hello everyone"
+    - "welcome back"
+    - "did you know"
+    - "smash that like"
+  contains_synthetic_media: false
+
+publishing:
+  daily_slots_utc: ["16:30", "23:30"]
+  default_hashtags: ["#Shorts", "#Engineering", "#Animation"]
+  category_id: "28"
+  made_for_kids: false

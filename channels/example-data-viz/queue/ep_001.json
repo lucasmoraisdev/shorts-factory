@@ -1,0 +1,179 @@
+{
+  "episode_id": "ep_001",
+  "channel": "example-data-viz",
+  "format": "short",
+  "title": "Mount Everest Fits Inside the Ocean With Room to Spare",
+  "description": "Comparing Mount Everest against the depth of the Mariana Trench and ocean pressure zones.\n\nSource: NOAA Ocean Exploration & USGS\n\n#Shorts #DataViz #Ocean #Science",
+  "hashtags": [
+    "#Shorts",
+    "#DataViz",
+    "#Ocean",
+    "#Science"
+  ],
+  "topic_slug": "mariana-trench-vs-mount-everest",
+  "source_data_note": "Source: NOAA Ocean Exploration & USGS",
+  "related_episode_id": "",
+  "pinned_comment": "Did you expect two kilometers of water left above Everest?",
+  "status": "draft",
+  "approved_by_human": false,
+  "human_notes": "",
+  "graph_scenes": [
+    {
+      "id": "s1",
+      "narration": "Drop Mount Everest into the deepest ocean trench, and two kilometers of water remain above its peak.",
+      "visual_type": "hook_counter",
+      "headline": "Deepest Point on Earth",
+      "subtitle": "Challenger Deep, Mariana Trench",
+      "unit": "m",
+      "highlight_label": "BELOW SEA LEVEL",
+      "sfx_cue": "impact",
+      "points": [
+        {
+          "label": "Challenger Deep",
+          "value": 10935,
+          "display_value": "10,935 m",
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "narration": "Sunlight fades completely around one thousand meters down, yet the seafloor keeps plunging ten times deeper.",
+      "visual_type": "bar_chart",
+      "headline": "Ocean Depth vs. Famous Landmarks",
+      "subtitle": "Vertical scale in meters",
+      "unit": "m",
+      "highlight_label": "Mariana Trench",
+      "sfx_cue": "click",
+      "points": [
+        {
+          "label": "Burj Khalifa",
+          "value": 828,
+          "display_value": "828 m",
+          "color": "#64748B"
+        },
+        {
+          "label": "Titanic Wreck",
+          "value": 3800,
+          "display_value": "3,800 m",
+          "color": "#64748B"
+        },
+        {
+          "label": "Mount Everest",
+          "value": 8849,
+          "display_value": "8,849 m",
+          "color": "#F59E0B"
+        },
+        {
+          "label": "Mariana Trench",
+          "value": 10935,
+          "display_value": "10,935 m",
+          "color": "#38BDF8"
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "narration": "Every ten meters of depth adds another atmosphere of crushing water pressure on anything descending below.",
+      "visual_type": "scale_race",
+      "headline": "Pressure Escalation Underwater",
+      "subtitle": "Atmospheres of pressure by depth",
+      "unit": "atm",
+      "sfx_cue": "riser",
+      "points": [
+        {
+          "label": "Sea Surface",
+          "value": 1,
+          "display_value": "1 atm",
+          "sublabel": "0 m",
+          "color": "#64748B"
+        },
+        {
+          "label": "Scuba Limit",
+          "value": 5,
+          "display_value": "5 atm",
+          "sublabel": "40 m",
+          "color": "#10B981"
+        },
+        {
+          "label": "Titanic Depth",
+          "value": 380,
+          "display_value": "380 atm",
+          "sublabel": "3,800 m",
+          "color": "#F59E0B"
+        },
+        {
+          "label": "Challenger Deep",
+          "value": 1086,
+          "display_value": "1,086 atm",
+          "sublabel": "10,935 m",
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "narration": "At the bottom, pressure reaches over one thousand atmospheres, equivalent to fifty jumbo jets stacked on one person.",
+      "visual_type": "split_vs",
+      "headline": "Surface vs. Challenger Deep",
+      "subtitle": "Atmospheric pressure comparison",
+      "unit": "atm",
+      "sfx_cue": "impact",
+      "points": [
+        {
+          "label": "Sea Level",
+          "value": 1,
+          "display_value": "1 atm",
+          "sublabel": "Normal air weight",
+          "color": "#64748B"
+        },
+        {
+          "label": "Trench Floor",
+          "value": 1086,
+          "display_value": "1,086 atm",
+          "sublabel": "Over 1,000x surface",
+          "color": "#EF4444"
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "narration": "Even after decades of deep submersibles, humanity has mapped Mars in higher detail than our own ocean floor.",
+      "visual_type": "stat_grid",
+      "headline": "Deep Ocean Snapshot",
+      "subtitle": "Key figures from NOAA surveys",
+      "unit": "",
+      "sfx_cue": "click",
+      "points": [
+        {
+          "label": "Max Depth",
+          "value": 10935,
+          "display_value": "10.9 km",
+          "sublabel": "Challenger Deep",
+          "color": "#38BDF8"
+        },
+        {
+          "label": "Water Temp",
+          "value": 2,
+          "display_value": "1 to 4 °C",
+          "sublabel": "Near freezing",
+          "color": "#10B981"
+        },
+        {
+          "label": "Everest Margin",
+          "value": 2086,
+          "display_value": "2,086 m",
+          "sublabel": "Water above summit",
+          "color": "#F59E0B"
+        },
+        {
+          "label": "High-Res Mapped",
+          "value": 26,
+          "display_value": "~26%",
+          "sublabel": "Global seabed",
+          "color": "#EF4444"
+        }
+      ]
+    }
+  ]
+}

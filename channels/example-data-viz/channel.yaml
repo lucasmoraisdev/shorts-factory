@@ -1,0 +1,47 @@
+slug: example-data-viz
+display_name: "Data Pulse Demo"
+language: en-US
+niche: "Science, geography, and historical scale explained through animated data visualizations"
+engine: remotion_graph
+
+voice:
+  chatterbox_ref_audio: ""
+  chatterbox_exaggeration: 0.42
+  chatterbox_cfg_weight: 0.50
+  kokoro_voice: am_onyx
+  edge_voice: en-US-BrianMultilingualNeural
+  speed: 0.96
+  bass_boost_db: 1.8
+  treble_boost_db: 1.0
+  music_bed: ambient_data
+
+visual:
+  animation_style: "dark_editorial_data_viz"
+  transition_style: "cut"
+  font_family: "'Bahnschrift', 'Segoe UI', 'Arial', system-ui, sans-serif"
+  style_guide: >-
+    Dark editorial data visualization on deep navy (#090D16) with subtle geometric grid,
+    high-contrast semantic accent colors (max 2 accents per video), clean sans-serif typography,
+    and on-screen data source citations.
+  accent_color: "#10B981"
+  secondary_color: "#F59E0B"
+  danger_color: "#EF4444"
+  bg_color: "#090D16"
+  caption_highlight: "#FACC15"
+  burn_tech_badge: false
+
+editorial:
+  short_target_words: [85, 115]
+  long_chapter_words: [220, 320]
+  forbidden_patterns:
+    - "hello everyone"
+    - "welcome back"
+    - "did you know"
+    - "smash that like"
+  contains_synthetic_media: false
+
+publishing:
+  daily_slots_utc: ["16:30", "23:30"]
+  default_hashtags: ["#Shorts", "#DataViz", "#Science"]
+  category_id: "27"
+  made_for_kids: false
